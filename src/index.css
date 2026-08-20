@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-navy: #071B5C;
+    --color-navy-dark: #040F35;
+    --color-navy-light: #0D2B8A;
+    --color-dizi-yellow: #F4FF5A;
+    --color-dizi-yellow-muted: #E2EC4B;
+    --color-luxury-black: #070707;
+    --color-charcoal: #111318;
+    --color-charcoal-light: #1A1D24;
+    --color-soft-white: #F8F8F5;
+    --color-muted-gray: #A7A9B0;
+    --color-champagne: #C9B98A;
+  }
+
+  body {
+    background-color: #070707;
+    color: #F8F8F5;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Syne', sans-serif;
+  }
+
+  .font-serif-quote {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-mono-code {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070707;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A1D24;
+  border-radius: 9999px;
+  border: 1px solid rgba(244, 255, 90, 0.15);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F4FF5A;
+}
+
+/* Background Grids & Patterns */
+.bg-luxury-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
+.bg-radial-navy-glow {
+  background: radial-gradient(circle at 50% 30%, rgba(7, 27, 92, 0.45) 0%, rgba(7, 7, 7, 0.95) 70%, #070707 100%);
+}
+
+.bg-radial-yellow-glow {
+  background: radial-gradient(circle at center, rgba(244, 255, 90, 0.06) 0%, transparent 65%);
+}
+
+/* Text Shimmer & Glow Effects */
+.text-glow-yellow {
+  text-shadow: 0 0 24px rgba(244, 255, 90, 0.4);
+}
+
+.box-glow-yellow {
+  box-shadow: 0 10px 30px -10px rgba(244, 255, 90, 0.2), 0 0 1px 1px rgba(244, 255, 90, 0.4);
+}
+
+.box-glow-navy {
+  box-shadow: 0 20px 40px -15px rgba(7, 27, 92, 0.6);
+}
+
+/* Magnetic / Smooth Transitions */
+.luxury-transition {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
